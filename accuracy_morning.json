@@ -1,6 +1,6 @@
 {
  "model": "METEO",
- "n": 1855,
+ "n": 1861,
  "mae": 0.85,
  "bias": -0.48,
  "rows": [
@@ -24118,6 +24118,84 @@
    "actual": 17.0,
    "err": 0.0,
    "peak_local": null
+  },
+  {
+   "city": "Ankara",
+   "date": "2026-11-29",
+   "date_display": "11/29",
+   "snap_date": "2026-11-29",
+   "time": "11:46",
+   "local_hhmm": "06:46",
+   "hour": 11,
+   "meteo": 11,
+   "actual": 12.0,
+   "err": -1.0,
+   "peak_local": null
+  },
+  {
+   "city": "Buenos Aires",
+   "date": "2026-11-29",
+   "date_display": "11/29",
+   "snap_date": "2026-11-29",
+   "time": "11:46",
+   "local_hhmm": "00:46",
+   "hour": 11,
+   "meteo": 32,
+   "actual": 34.0,
+   "err": -2.0,
+   "peak_local": null
+  },
+  {
+   "city": "Busan",
+   "date": "2026-11-29",
+   "date_display": "11/29",
+   "snap_date": "2026-11-29",
+   "time": "11:46",
+   "local_hhmm": "12:46",
+   "hour": 11,
+   "meteo": 10,
+   "actual": 10.0,
+   "err": 0.0,
+   "peak_local": null
+  },
+  {
+   "city": "Cape Town",
+   "date": "2026-11-29",
+   "date_display": "11/29",
+   "snap_date": "2026-11-29",
+   "time": "11:46",
+   "local_hhmm": "05:46",
+   "hour": 11,
+   "meteo": 23,
+   "actual": 24.0,
+   "err": -1.0,
+   "peak_local": null
+  },
+  {
+   "city": "Chengdu",
+   "date": "2026-11-29",
+   "date_display": "11/29",
+   "snap_date": "2026-11-29",
+   "time": "11:46",
+   "local_hhmm": "11:46",
+   "hour": 11,
+   "meteo": 19,
+   "actual": 20.0,
+   "err": -1.0,
+   "peak_local": null
+  },
+  {
+   "city": "Chongqing",
+   "date": "2026-11-29",
+   "date_display": "11/29",
+   "snap_date": "2026-11-29",
+   "time": "11:46",
+   "local_hhmm": "11:46",
+   "hour": 11,
+   "meteo": 20,
+   "actual": 20.0,
+   "err": 0.0,
+   "peak_local": null
   }
  ],
  "cities": [
@@ -24139,11 +24217,11 @@
   },
   {
    "city": "Ankara",
-   "n": 89,
+   "n": 90,
    "mae": 1.06,
    "periods": {
     "09-12": {
-     "n": 65,
+     "n": 66,
      "mae": 0.92
     },
     "06-09": {
@@ -24183,11 +24261,11 @@
   },
   {
    "city": "Buenos Aires",
-   "n": 45,
+   "n": 46,
    "mae": 1.76,
    "periods": {
     "09-12": {
-     "n": 45,
+     "n": 46,
      "mae": 1.76
     }
    },
@@ -24195,11 +24273,11 @@
   },
   {
    "city": "Busan",
-   "n": 89,
-   "mae": 0.25,
+   "n": 90,
+   "mae": 0.24,
    "periods": {
     "09-12": {
-     "n": 51,
+     "n": 52,
      "mae": 0.27
     },
     "06-09": {
@@ -24211,11 +24289,11 @@
   },
   {
    "city": "Cape Town",
-   "n": 93,
+   "n": 94,
    "mae": 0.87,
    "periods": {
     "09-12": {
-     "n": 69,
+     "n": 70,
      "mae": 0.83
     },
     "06-09": {
@@ -24227,12 +24305,12 @@
   },
   {
    "city": "Chengdu",
-   "n": 92,
-   "mae": 0.27,
+   "n": 93,
+   "mae": 0.28,
    "periods": {
     "09-12": {
-     "n": 69,
-     "mae": 0.28
+     "n": 70,
+     "mae": 0.29
     },
     "06-09": {
      "n": 23,
@@ -24255,11 +24333,11 @@
   },
   {
    "city": "Chongqing",
-   "n": 81,
+   "n": 82,
    "mae": 0.32,
    "periods": {
     "09-12": {
-     "n": 57,
+     "n": 58,
      "mae": 0.26
     },
     "06-09": {
