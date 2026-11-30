@@ -1,6 +1,6 @@
 {
  "model": "METEO",
- "n": 3490,
+ "n": 3491,
  "mae": 0.84,
  "bias": -0.56,
  "rows": [
@@ -45336,6 +45336,19 @@
    "peak_local": null
   },
   {
+   "city": "Atlanta",
+   "date": "2026-11-29",
+   "date_display": "11/29",
+   "snap_date": "2026-11-29",
+   "time": "02:10",
+   "local_hhmm": "13:10",
+   "hour": 2,
+   "meteo": 61,
+   "actual": 61.0,
+   "err": 0.0,
+   "peak_local": null
+  },
+  {
    "city": "Austin",
    "date": "2026-11-29",
    "date_display": "11/29",
@@ -45450,7 +45463,7 @@
   },
   {
    "city": "Atlanta",
-   "n": 106,
+   "n": 107,
    "mae": 0.92,
    "periods": {
     "21-24": {
@@ -45458,8 +45471,8 @@
      "mae": 1.09
     },
     "其他": {
-     "n": 59,
-     "mae": 0.81
+     "n": 60,
+     "mae": 0.8
     },
     "18-21": {
      "n": 1,
