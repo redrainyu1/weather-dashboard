@@ -15710,5 +15710,45 @@
  "highest-temperature-in-singapore-on-december-4-2026": {
   "temp": 32.0,
   "peak_bj": null
+ },
+ "highest-temperature-in-atlanta-on-december-4-2026": {
+  "temp": 67.0,
+  "peak_bj": null
+ },
+ "highest-temperature-in-atlanta-on-december-5-2026": {
+  "temp": 79.0,
+  "peak_bj": null
+ },
+ "highest-temperature-in-austin-on-december-5-2026": {
+  "temp": 85.0,
+  "peak_bj": null
+ },
+ "highest-temperature-in-buenos-aires-on-december-5-2026": {
+  "temp": 31.0,
+  "peak_bj": null
+ },
+ "highest-temperature-in-busan-on-december-5-2026": {
+  "temp": 15.0,
+  "peak_bj": null
+ },
+ "highest-temperature-in-chengdu-on-december-5-2026": {
+  "temp": 21.0,
+  "peak_bj": null
+ },
+ "highest-temperature-in-chicago-on-december-4-2026": {
+  "temp": 57.0,
+  "peak_bj": null
+ },
+ "highest-temperature-in-chicago-on-december-5-2026": {
+  "temp": 57.0,
+  "peak_bj": null
+ },
+ "highest-temperature-in-chongqing-on-december-5-2026": {
+  "temp": 21.0,
+  "peak_bj": null
+ },
+ "highest-temperature-in-dallas-on-december-5-2026": {
+  "temp": 83.0,
+  "peak_bj": null
  }
 }
