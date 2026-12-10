@@ -1,6 +1,6 @@
 {
  "model": "METEO",
- "n": 3546,
+ "n": 3550,
  "mae": 0.84,
  "bias": -0.56,
  "rows": [
@@ -46101,6 +46101,58 @@
    "actual": 17.0,
    "err": 0.0,
    "peak_local": null
+  },
+  {
+   "city": "Busan",
+   "date": "2026-12-08",
+   "date_display": "12/08",
+   "snap_date": "2026-12-08",
+   "time": "07:32",
+   "local_hhmm": "08:32",
+   "hour": 7,
+   "meteo": 15,
+   "actual": 15.0,
+   "err": 0.0,
+   "peak_local": null
+  },
+  {
+   "city": "Cape Town",
+   "date": "2026-12-08",
+   "date_display": "12/08",
+   "snap_date": "2026-12-08",
+   "time": "07:32",
+   "local_hhmm": "01:32",
+   "hour": 7,
+   "meteo": 27,
+   "actual": 28.0,
+   "err": -1.0,
+   "peak_local": null
+  },
+  {
+   "city": "Chengdu",
+   "date": "2026-12-08",
+   "date_display": "12/08",
+   "snap_date": "2026-12-08",
+   "time": "07:32",
+   "local_hhmm": "07:32",
+   "hour": 7,
+   "meteo": 12,
+   "actual": 12.0,
+   "err": 0.0,
+   "peak_local": null
+  },
+  {
+   "city": "Chongqing",
+   "date": "2026-12-08",
+   "date_display": "12/08",
+   "snap_date": "2026-12-08",
+   "time": "07:32",
+   "local_hhmm": "07:32",
+   "hour": 7,
+   "meteo": 10,
+   "actual": 10.0,
+   "err": 0.0,
+   "peak_local": null
   }
  ],
  "cities": [
@@ -46286,7 +46338,7 @@
   },
   {
    "city": "Busan",
-   "n": 106,
+   "n": 107,
    "mae": 0.29,
    "periods": {
     "21-24": {
@@ -46298,7 +46350,7 @@
      "mae": 0.25
     },
     "06-09": {
-     "n": 28,
+     "n": 29,
      "mae": 0.21
     },
     "15-18": {
@@ -46318,8 +46370,8 @@
   },
   {
    "city": "Cape Town",
-   "n": 105,
-   "mae": 0.32,
+   "n": 106,
+   "mae": 0.33,
    "periods": {
     "21-24": {
      "n": 2,
@@ -46342,15 +46394,15 @@
      "mae": 0.57
     },
     "06-09": {
-     "n": 9,
-     "mae": 1.11
+     "n": 10,
+     "mae": 1.1
     }
    },
    "best_period": "18-21"
   },
   {
    "city": "Chengdu",
-   "n": 107,
+   "n": 108,
    "mae": 0.31,
    "periods": {
     "12-15": {
@@ -46370,8 +46422,8 @@
      "mae": 0.2
     },
     "06-09": {
-     "n": 10,
-     "mae": 0.4
+     "n": 11,
+     "mae": 0.36
     }
    },
    "best_period": "12-15"
@@ -46402,7 +46454,7 @@
   },
   {
    "city": "Chongqing",
-   "n": 100,
+   "n": 101,
    "mae": 0.28,
    "periods": {
     "12-15": {
@@ -46410,8 +46462,8 @@
      "mae": 0.11
     },
     "06-09": {
-     "n": 13,
-     "mae": 0.23
+     "n": 14,
+     "mae": 0.21
     },
     "09-12": {
      "n": 34,
