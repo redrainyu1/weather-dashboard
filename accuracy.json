@@ -1,6 +1,6 @@
 {
  "model": "METEO",
- "n": 3550,
+ "n": 3561,
  "mae": 0.84,
  "bias": -0.56,
  "rows": [
@@ -46153,12 +46153,155 @@
    "actual": 10.0,
    "err": 0.0,
    "peak_local": null
+  },
+  {
+   "city": "Amsterdam",
+   "date": "2026-12-10",
+   "date_display": "12/10",
+   "snap_date": "2026-12-10",
+   "time": "08:12",
+   "local_hhmm": "01:12",
+   "hour": 8,
+   "meteo": 11,
+   "actual": 11.0,
+   "err": 0.0,
+   "peak_local": null
+  },
+  {
+   "city": "Busan",
+   "date": "2026-12-10",
+   "date_display": "12/10",
+   "snap_date": "2026-12-10",
+   "time": "08:12",
+   "local_hhmm": "09:12",
+   "hour": 8,
+   "meteo": 11,
+   "actual": 11.0,
+   "err": 0.0,
+   "peak_local": null
+  },
+  {
+   "city": "Cape Town",
+   "date": "2026-12-10",
+   "date_display": "12/10",
+   "snap_date": "2026-12-10",
+   "time": "08:12",
+   "local_hhmm": "02:12",
+   "hour": 8,
+   "meteo": 33,
+   "actual": 36.0,
+   "err": -3.0,
+   "peak_local": null
+  },
+  {
+   "city": "Chengdu",
+   "date": "2026-12-10",
+   "date_display": "12/10",
+   "snap_date": "2026-12-10",
+   "time": "08:12",
+   "local_hhmm": "08:12",
+   "hour": 8,
+   "meteo": 12,
+   "actual": 12.0,
+   "err": 0.0,
+   "peak_local": null
+  },
+  {
+   "city": "Chongqing",
+   "date": "2026-12-10",
+   "date_display": "12/10",
+   "snap_date": "2026-12-10",
+   "time": "08:12",
+   "local_hhmm": "08:12",
+   "hour": 8,
+   "meteo": 12,
+   "actual": 12.0,
+   "err": 0.0,
+   "peak_local": null
+  },
+  {
+   "city": "London",
+   "date": "2026-12-10",
+   "date_display": "12/10",
+   "snap_date": "2026-12-10",
+   "time": "08:12",
+   "local_hhmm": "00:12",
+   "hour": 8,
+   "meteo": 13,
+   "actual": 13.0,
+   "err": 0.0,
+   "peak_local": null
+  },
+  {
+   "city": "Atlanta",
+   "date": "2026-12-10",
+   "date_display": "12/10",
+   "snap_date": "2026-12-10",
+   "time": "01:56",
+   "local_hhmm": "12:56",
+   "hour": 1,
+   "meteo": 57,
+   "actual": 59.0,
+   "err": -2.0,
+   "peak_local": null
+  },
+  {
+   "city": "Austin",
+   "date": "2026-12-10",
+   "date_display": "12/10",
+   "snap_date": "2026-12-10",
+   "time": "01:56",
+   "local_hhmm": "11:56",
+   "hour": 1,
+   "meteo": 68,
+   "actual": 69.0,
+   "err": -1.0,
+   "peak_local": null
+  },
+  {
+   "city": "Buenos Aires",
+   "date": "2026-12-10",
+   "date_display": "12/10",
+   "snap_date": "2026-12-10",
+   "time": "01:56",
+   "local_hhmm": "14:56",
+   "hour": 1,
+   "meteo": 29,
+   "actual": 29.0,
+   "err": 0.0,
+   "peak_local": null
+  },
+  {
+   "city": "Chicago",
+   "date": "2026-12-10",
+   "date_display": "12/10",
+   "snap_date": "2026-12-10",
+   "time": "01:56",
+   "local_hhmm": "11:56",
+   "hour": 1,
+   "meteo": 45,
+   "actual": 45.0,
+   "err": 0.0,
+   "peak_local": null
+  },
+  {
+   "city": "Dallas",
+   "date": "2026-12-10",
+   "date_display": "12/10",
+   "snap_date": "2026-12-10",
+   "time": "01:56",
+   "local_hhmm": "11:56",
+   "hour": 1,
+   "meteo": 63,
+   "actual": 63.0,
+   "err": 0.0,
+   "peak_local": null
   }
  ],
  "cities": [
   {
    "city": "Amsterdam",
-   "n": 90,
+   "n": 91,
    "mae": 0.21,
    "periods": {
     "21-24": {
@@ -46186,7 +46329,7 @@
      "mae": 0.67
     },
     "06-09": {
-     "n": 3,
+     "n": 4,
      "mae": 0.0
     }
    },
@@ -46230,16 +46373,16 @@
   },
   {
    "city": "Atlanta",
-   "n": 110,
-   "mae": 0.94,
+   "n": 111,
+   "mae": 0.95,
    "periods": {
     "21-24": {
      "n": 45,
      "mae": 1.09
     },
     "其他": {
-     "n": 63,
-     "mae": 0.84
+     "n": 64,
+     "mae": 0.86
     },
     "18-21": {
      "n": 1,
@@ -46254,7 +46397,7 @@
   },
   {
    "city": "Austin",
-   "n": 110,
+   "n": 111,
    "mae": 0.91,
    "periods": {
     "21-24": {
@@ -46262,8 +46405,8 @@
      "mae": 1.33
     },
     "其他": {
-     "n": 75,
-     "mae": 0.61
+     "n": 76,
+     "mae": 0.62
     },
     "06-09": {
      "n": 1,
@@ -46314,16 +46457,16 @@
   },
   {
    "city": "Buenos Aires",
-   "n": 111,
-   "mae": 1.41,
+   "n": 112,
+   "mae": 1.4,
    "periods": {
     "21-24": {
      "n": 80,
      "mae": 1.51
     },
     "其他": {
-     "n": 18,
-     "mae": 1.06
+     "n": 19,
+     "mae": 1.0
     },
     "18-21": {
      "n": 10,
@@ -46338,7 +46481,7 @@
   },
   {
    "city": "Busan",
-   "n": 107,
+   "n": 108,
    "mae": 0.29,
    "periods": {
     "21-24": {
@@ -46350,8 +46493,8 @@
      "mae": 0.25
     },
     "06-09": {
-     "n": 29,
-     "mae": 0.21
+     "n": 30,
+     "mae": 0.2
     },
     "15-18": {
      "n": 1,
@@ -46370,8 +46513,8 @@
   },
   {
    "city": "Cape Town",
-   "n": 106,
-   "mae": 0.33,
+   "n": 107,
+   "mae": 0.36,
    "periods": {
     "21-24": {
      "n": 2,
@@ -46394,16 +46537,16 @@
      "mae": 0.57
     },
     "06-09": {
-     "n": 10,
-     "mae": 1.1
+     "n": 11,
+     "mae": 1.27
     }
    },
    "best_period": "18-21"
   },
   {
    "city": "Chengdu",
-   "n": 108,
-   "mae": 0.31,
+   "n": 109,
+   "mae": 0.3,
    "periods": {
     "12-15": {
      "n": 49,
@@ -46422,24 +46565,24 @@
      "mae": 0.2
     },
     "06-09": {
-     "n": 11,
-     "mae": 0.36
+     "n": 12,
+     "mae": 0.33
     }
    },
    "best_period": "12-15"
   },
   {
    "city": "Chicago",
-   "n": 104,
-   "mae": 1.06,
+   "n": 105,
+   "mae": 1.05,
    "periods": {
     "21-24": {
      "n": 39,
      "mae": 1.31
     },
     "其他": {
-     "n": 60,
-     "mae": 0.82
+     "n": 61,
+     "mae": 0.8
     },
     "18-21": {
      "n": 2,
@@ -46454,16 +46597,16 @@
   },
   {
    "city": "Chongqing",
-   "n": 101,
-   "mae": 0.28,
+   "n": 102,
+   "mae": 0.27,
    "periods": {
     "12-15": {
      "n": 38,
      "mae": 0.11
     },
     "06-09": {
-     "n": 14,
-     "mae": 0.21
+     "n": 15,
+     "mae": 0.2
     },
     "09-12": {
      "n": 34,
@@ -46486,16 +46629,16 @@
   },
   {
    "city": "Dallas",
-   "n": 99,
-   "mae": 1.2,
+   "n": 100,
+   "mae": 1.19,
    "periods": {
     "21-24": {
      "n": 32,
      "mae": 1.5
     },
     "其他": {
-     "n": 56,
-     "mae": 0.75
+     "n": 57,
+     "mae": 0.74
     },
     "18-21": {
      "n": 5,
@@ -46810,8 +46953,8 @@
   },
   {
    "city": "London",
-   "n": 60,
-   "mae": 0.5,
+   "n": 61,
+   "mae": 0.49,
    "periods": {
     "21-24": {
      "n": 20,
@@ -46830,8 +46973,8 @@
      "mae": 0.5
     },
     "06-09": {
-     "n": 1,
-     "mae": 1.0
+     "n": 2,
+     "mae": 0.5
     },
     "12-15": {
      "n": 7,
