@@ -1,6 +1,6 @@
 {
  "model": "METEO",
- "n": 3561,
+ "n": 3564,
  "mae": 0.84,
  "bias": -0.56,
  "rows": [
@@ -46272,6 +46272,32 @@
    "peak_local": null
   },
   {
+   "city": "Busan",
+   "date": "2026-12-11",
+   "date_display": "12/11",
+   "snap_date": "2026-12-11",
+   "time": "01:56",
+   "local_hhmm": "02:56",
+   "hour": 1,
+   "meteo": 10,
+   "actual": 12.0,
+   "err": -2.0,
+   "peak_local": null
+  },
+  {
+   "city": "Chengdu",
+   "date": "2026-12-11",
+   "date_display": "12/11",
+   "snap_date": "2026-12-11",
+   "time": "01:56",
+   "local_hhmm": "01:56",
+   "hour": 1,
+   "meteo": 10,
+   "actual": 11.0,
+   "err": -1.0,
+   "peak_local": null
+  },
+  {
    "city": "Chicago",
    "date": "2026-12-10",
    "date_display": "12/10",
@@ -46282,6 +46308,19 @@
    "meteo": 45,
    "actual": 45.0,
    "err": 0.0,
+   "peak_local": null
+  },
+  {
+   "city": "Chongqing",
+   "date": "2026-12-11",
+   "date_display": "12/11",
+   "snap_date": "2026-12-11",
+   "time": "01:56",
+   "local_hhmm": "01:56",
+   "hour": 1,
+   "meteo": 12,
+   "actual": 13.0,
+   "err": -1.0,
    "peak_local": null
   },
   {
@@ -46481,8 +46520,8 @@
   },
   {
    "city": "Busan",
-   "n": 108,
-   "mae": 0.29,
+   "n": 109,
+   "mae": 0.3,
    "periods": {
     "21-24": {
      "n": 2,
@@ -46505,8 +46544,8 @@
      "mae": 0.06
     },
     "其他": {
-     "n": 8,
-     "mae": 0.88
+     "n": 9,
+     "mae": 1.0
     }
    },
    "best_period": "12-15"
@@ -46545,8 +46584,8 @@
   },
   {
    "city": "Chengdu",
-   "n": 109,
-   "mae": 0.3,
+   "n": 110,
+   "mae": 0.31,
    "periods": {
     "12-15": {
      "n": 49,
@@ -46557,8 +46596,8 @@
      "mae": 0.29
     },
     "其他": {
-     "n": 5,
-     "mae": 2.2
+     "n": 6,
+     "mae": 2.0
     },
     "15-18": {
      "n": 5,
@@ -46597,8 +46636,8 @@
   },
   {
    "city": "Chongqing",
-   "n": 102,
-   "mae": 0.27,
+   "n": 103,
+   "mae": 0.28,
    "periods": {
     "12-15": {
      "n": 38,
@@ -46617,8 +46656,8 @@
      "mae": 0.0
     },
     "其他": {
-     "n": 9,
-     "mae": 1.44
+     "n": 10,
+     "mae": 1.4
     },
     "18-21": {
      "n": 2,
