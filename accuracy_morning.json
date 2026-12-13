@@ -1,6 +1,6 @@
 {
  "model": "METEO",
- "n": 1882,
+ "n": 1886,
  "mae": 0.84,
  "bias": -0.47,
  "rows": [
@@ -24469,6 +24469,58 @@
    "actual": 13.0,
    "err": 0.0,
    "peak_local": null
+  },
+  {
+   "city": "Busan",
+   "date": "2026-12-12",
+   "date_display": "12/12",
+   "snap_date": "2026-12-12",
+   "time": "09:21",
+   "local_hhmm": "10:21",
+   "hour": 9,
+   "meteo": 11,
+   "actual": 11.0,
+   "err": 0.0,
+   "peak_local": null
+  },
+  {
+   "city": "Cape Town",
+   "date": "2026-12-12",
+   "date_display": "12/12",
+   "snap_date": "2026-12-12",
+   "time": "09:21",
+   "local_hhmm": "03:21",
+   "hour": 9,
+   "meteo": 23,
+   "actual": 23.0,
+   "err": 0.0,
+   "peak_local": null
+  },
+  {
+   "city": "Chengdu",
+   "date": "2026-12-12",
+   "date_display": "12/12",
+   "snap_date": "2026-12-12",
+   "time": "09:21",
+   "local_hhmm": "09:21",
+   "hour": 9,
+   "meteo": 11,
+   "actual": 11.0,
+   "err": 0.0,
+   "peak_local": null
+  },
+  {
+   "city": "Chongqing",
+   "date": "2026-12-12",
+   "date_display": "12/12",
+   "snap_date": "2026-12-12",
+   "time": "09:21",
+   "local_hhmm": "09:21",
+   "hour": 9,
+   "meteo": 10,
+   "actual": 10.0,
+   "err": 0.0,
+   "peak_local": null
   }
  ],
  "cities": [
@@ -24546,11 +24598,11 @@
   },
   {
    "city": "Busan",
-   "n": 94,
+   "n": 95,
    "mae": 0.23,
    "periods": {
     "09-12": {
-     "n": 53,
+     "n": 54,
      "mae": 0.26
     },
     "06-09": {
@@ -24562,12 +24614,12 @@
   },
   {
    "city": "Cape Town",
-   "n": 98,
-   "mae": 0.9,
+   "n": 99,
+   "mae": 0.89,
    "periods": {
     "09-12": {
-     "n": 71,
-     "mae": 0.82
+     "n": 72,
+     "mae": 0.81
     },
     "06-09": {
      "n": 27,
@@ -24578,11 +24630,11 @@
   },
   {
    "city": "Chengdu",
-   "n": 97,
+   "n": 98,
    "mae": 0.28,
    "periods": {
     "09-12": {
-     "n": 71,
+     "n": 72,
      "mae": 0.28
     },
     "06-09": {
@@ -24606,11 +24658,11 @@
   },
   {
    "city": "Chongqing",
-   "n": 86,
+   "n": 87,
    "mae": 0.3,
    "periods": {
     "09-12": {
-     "n": 59,
+     "n": 60,
      "mae": 0.25
     },
     "06-09": {

@@ -1,6 +1,6 @@
 {
  "model": "METEO",
- "n": 3564,
+ "n": 3573,
  "mae": 0.84,
  "bias": -0.56,
  "rows": [
@@ -46335,6 +46335,123 @@
    "actual": 63.0,
    "err": 0.0,
    "peak_local": null
+  },
+  {
+   "city": "Busan",
+   "date": "2026-12-12",
+   "date_display": "12/12",
+   "snap_date": "2026-12-12",
+   "time": "09:21",
+   "local_hhmm": "10:21",
+   "hour": 9,
+   "meteo": 11,
+   "actual": 11.0,
+   "err": 0.0,
+   "peak_local": null
+  },
+  {
+   "city": "Cape Town",
+   "date": "2026-12-12",
+   "date_display": "12/12",
+   "snap_date": "2026-12-12",
+   "time": "09:21",
+   "local_hhmm": "03:21",
+   "hour": 9,
+   "meteo": 23,
+   "actual": 23.0,
+   "err": 0.0,
+   "peak_local": null
+  },
+  {
+   "city": "Chengdu",
+   "date": "2026-12-12",
+   "date_display": "12/12",
+   "snap_date": "2026-12-12",
+   "time": "09:21",
+   "local_hhmm": "09:21",
+   "hour": 9,
+   "meteo": 11,
+   "actual": 11.0,
+   "err": 0.0,
+   "peak_local": null
+  },
+  {
+   "city": "Chongqing",
+   "date": "2026-12-12",
+   "date_display": "12/12",
+   "snap_date": "2026-12-12",
+   "time": "09:21",
+   "local_hhmm": "09:21",
+   "hour": 9,
+   "meteo": 10,
+   "actual": 10.0,
+   "err": 0.0,
+   "peak_local": null
+  },
+  {
+   "city": "Atlanta",
+   "date": "2026-12-12",
+   "date_display": "12/12",
+   "snap_date": "2026-12-12",
+   "time": "01:29",
+   "local_hhmm": "12:29",
+   "hour": 1,
+   "meteo": 54,
+   "actual": 55.0,
+   "err": -1.0,
+   "peak_local": null
+  },
+  {
+   "city": "Austin",
+   "date": "2026-12-12",
+   "date_display": "12/12",
+   "snap_date": "2026-12-12",
+   "time": "01:29",
+   "local_hhmm": "11:29",
+   "hour": 1,
+   "meteo": 79,
+   "actual": 79.0,
+   "err": 0.0,
+   "peak_local": null
+  },
+  {
+   "city": "Buenos Aires",
+   "date": "2026-12-12",
+   "date_display": "12/12",
+   "snap_date": "2026-12-12",
+   "time": "01:29",
+   "local_hhmm": "14:29",
+   "hour": 1,
+   "meteo": 29,
+   "actual": 31.0,
+   "err": -2.0,
+   "peak_local": null
+  },
+  {
+   "city": "Chicago",
+   "date": "2026-12-12",
+   "date_display": "12/12",
+   "snap_date": "2026-12-12",
+   "time": "01:29",
+   "local_hhmm": "11:29",
+   "hour": 1,
+   "meteo": 57,
+   "actual": 57.0,
+   "err": 0.0,
+   "peak_local": null
+  },
+  {
+   "city": "Dallas",
+   "date": "2026-12-12",
+   "date_display": "12/12",
+   "snap_date": "2026-12-12",
+   "time": "01:29",
+   "local_hhmm": "11:29",
+   "hour": 1,
+   "meteo": 75,
+   "actual": 77.0,
+   "err": -2.0,
+   "peak_local": null
   }
  ],
  "cities": [
@@ -46412,7 +46529,7 @@
   },
   {
    "city": "Atlanta",
-   "n": 111,
+   "n": 112,
    "mae": 0.95,
    "periods": {
     "21-24": {
@@ -46420,7 +46537,7 @@
      "mae": 1.09
     },
     "其他": {
-     "n": 64,
+     "n": 65,
      "mae": 0.86
     },
     "18-21": {
@@ -46436,16 +46553,16 @@
   },
   {
    "city": "Austin",
-   "n": 111,
-   "mae": 0.91,
+   "n": 112,
+   "mae": 0.9,
    "periods": {
     "21-24": {
      "n": 30,
      "mae": 1.33
     },
     "其他": {
-     "n": 76,
-     "mae": 0.62
+     "n": 77,
+     "mae": 0.61
     },
     "06-09": {
      "n": 1,
@@ -46496,16 +46613,16 @@
   },
   {
    "city": "Buenos Aires",
-   "n": 112,
-   "mae": 1.4,
+   "n": 113,
+   "mae": 1.41,
    "periods": {
     "21-24": {
      "n": 80,
      "mae": 1.51
     },
     "其他": {
-     "n": 19,
-     "mae": 1.0
+     "n": 20,
+     "mae": 1.05
     },
     "18-21": {
      "n": 10,
@@ -46520,7 +46637,7 @@
   },
   {
    "city": "Busan",
-   "n": 109,
+   "n": 110,
    "mae": 0.3,
    "periods": {
     "21-24": {
@@ -46528,7 +46645,7 @@
      "mae": 2.0
     },
     "09-12": {
-     "n": 51,
+     "n": 52,
      "mae": 0.25
     },
     "06-09": {
@@ -46552,8 +46669,8 @@
   },
   {
    "city": "Cape Town",
-   "n": 107,
-   "mae": 0.36,
+   "n": 108,
+   "mae": 0.35,
    "periods": {
     "21-24": {
      "n": 2,
@@ -46568,8 +46685,8 @@
      "mae": 0.04
     },
     "09-12": {
-     "n": 7,
-     "mae": 0.86
+     "n": 8,
+     "mae": 0.75
     },
     "12-15": {
      "n": 14,
@@ -46584,7 +46701,7 @@
   },
   {
    "city": "Chengdu",
-   "n": 110,
+   "n": 111,
    "mae": 0.31,
    "periods": {
     "12-15": {
@@ -46592,8 +46709,8 @@
      "mae": 0.12
     },
     "09-12": {
-     "n": 38,
-     "mae": 0.29
+     "n": 39,
+     "mae": 0.28
     },
     "其他": {
      "n": 6,
@@ -46612,16 +46729,16 @@
   },
   {
    "city": "Chicago",
-   "n": 105,
-   "mae": 1.05,
+   "n": 106,
+   "mae": 1.04,
    "periods": {
     "21-24": {
      "n": 39,
      "mae": 1.31
     },
     "其他": {
-     "n": 61,
-     "mae": 0.8
+     "n": 62,
+     "mae": 0.79
     },
     "18-21": {
      "n": 2,
@@ -46636,7 +46753,7 @@
   },
   {
    "city": "Chongqing",
-   "n": 103,
+   "n": 104,
    "mae": 0.28,
    "periods": {
     "12-15": {
@@ -46648,8 +46765,8 @@
      "mae": 0.2
     },
     "09-12": {
-     "n": 34,
-     "mae": 0.24
+     "n": 35,
+     "mae": 0.23
     },
     "15-18": {
      "n": 4,
@@ -46668,16 +46785,16 @@
   },
   {
    "city": "Dallas",
-   "n": 100,
-   "mae": 1.19,
+   "n": 101,
+   "mae": 1.2,
    "periods": {
     "21-24": {
      "n": 32,
      "mae": 1.5
     },
     "其他": {
-     "n": 57,
-     "mae": 0.74
+     "n": 58,
+     "mae": 0.76
     },
     "18-21": {
      "n": 5,
