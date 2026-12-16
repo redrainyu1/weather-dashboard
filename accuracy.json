@@ -1,6 +1,6 @@
 {
  "model": "METEO",
- "n": 3573,
+ "n": 3576,
  "mae": 0.84,
  "bias": -0.56,
  "rows": [
@@ -46428,6 +46428,19 @@
    "peak_local": null
   },
   {
+   "city": "Busan",
+   "date": "2026-12-13",
+   "date_display": "12/13",
+   "snap_date": "2026-12-13",
+   "time": "01:29",
+   "local_hhmm": "02:29",
+   "hour": 1,
+   "meteo": 11,
+   "actual": 11.0,
+   "err": 0.0,
+   "peak_local": null
+  },
+  {
    "city": "Chicago",
    "date": "2026-12-12",
    "date_display": "12/12",
@@ -46437,6 +46450,19 @@
    "hour": 1,
    "meteo": 57,
    "actual": 57.0,
+   "err": 0.0,
+   "peak_local": null
+  },
+  {
+   "city": "Chongqing",
+   "date": "2026-12-13",
+   "date_display": "12/13",
+   "snap_date": "2026-12-13",
+   "time": "01:29",
+   "local_hhmm": "01:29",
+   "hour": 1,
+   "meteo": 10,
+   "actual": 10.0,
    "err": 0.0,
    "peak_local": null
   },
@@ -46451,6 +46477,19 @@
    "meteo": 75,
    "actual": 77.0,
    "err": -2.0,
+   "peak_local": null
+  },
+  {
+   "city": "Singapore",
+   "date": "2026-12-13",
+   "date_display": "12/13",
+   "snap_date": "2026-12-13",
+   "time": "01:29",
+   "local_hhmm": "01:29",
+   "hour": 1,
+   "meteo": 32,
+   "actual": 33.0,
+   "err": -1.0,
    "peak_local": null
   }
  ],
@@ -46637,7 +46676,7 @@
   },
   {
    "city": "Busan",
-   "n": 110,
+   "n": 111,
    "mae": 0.3,
    "periods": {
     "21-24": {
@@ -46661,8 +46700,8 @@
      "mae": 0.06
     },
     "其他": {
-     "n": 9,
-     "mae": 1.0
+     "n": 10,
+     "mae": 0.9
     }
    },
    "best_period": "12-15"
@@ -46753,7 +46792,7 @@
   },
   {
    "city": "Chongqing",
-   "n": 104,
+   "n": 105,
    "mae": 0.28,
    "periods": {
     "12-15": {
@@ -46773,8 +46812,8 @@
      "mae": 0.0
     },
     "其他": {
-     "n": 10,
-     "mae": 1.4
+     "n": 11,
+     "mae": 1.27
     },
     "18-21": {
      "n": 2,
@@ -47705,7 +47744,7 @@
   },
   {
    "city": "Singapore",
-   "n": 55,
+   "n": 56,
    "mae": 0.64,
    "periods": {
     "09-12": {
@@ -47725,8 +47764,8 @@
      "mae": 0.0
     },
     "其他": {
-     "n": 7,
-     "mae": 1.43
+     "n": 8,
+     "mae": 1.38
     }
    },
    "best_period": "15-18"

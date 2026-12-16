@@ -15894,5 +15894,17 @@
  "highest-temperature-in-dallas-on-december-12-2026": {
   "temp": 77.0,
   "peak_bj": null
+ },
+ "highest-temperature-in-busan-on-december-13-2026": {
+  "temp": 11.0,
+  "peak_bj": null
+ },
+ "highest-temperature-in-chongqing-on-december-13-2026": {
+  "temp": 10.0,
+  "peak_bj": null
+ },
+ "highest-temperature-in-singapore-on-december-13-2026": {
+  "temp": 33.0,
+  "peak_bj": null
  }
 }
