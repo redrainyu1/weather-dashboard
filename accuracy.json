@@ -1,6 +1,6 @@
 {
  "model": "METEO",
- "n": 3583,
+ "n": 3590,
  "mae": 0.84,
  "bias": -0.56,
  "rows": [
@@ -46571,6 +46571,19 @@
    "peak_local": null
   },
   {
+   "city": "Busan",
+   "date": "2026-12-17",
+   "date_display": "12/17",
+   "snap_date": "2026-12-17",
+   "time": "07:04",
+   "local_hhmm": "08:04",
+   "hour": 7,
+   "meteo": 12,
+   "actual": 12.0,
+   "err": 0.0,
+   "peak_local": null
+  },
+  {
    "city": "Dallas",
    "date": "2026-12-16",
    "date_display": "12/16",
@@ -46581,6 +46594,84 @@
    "meteo": 66,
    "actual": 67.0,
    "err": -1.0,
+   "peak_local": null
+  },
+  {
+   "city": "Kuala Lumpur",
+   "date": "2026-12-17",
+   "date_display": "12/17",
+   "snap_date": "2026-12-17",
+   "time": "07:04",
+   "local_hhmm": "07:04",
+   "hour": 7,
+   "meteo": 32,
+   "actual": 33.0,
+   "err": -1.0,
+   "peak_local": null
+  },
+  {
+   "city": "Cape Town",
+   "date": "2026-12-17",
+   "date_display": "12/17",
+   "snap_date": "2026-12-17",
+   "time": "07:04",
+   "local_hhmm": "01:04",
+   "hour": 7,
+   "meteo": 24,
+   "actual": 25.0,
+   "err": -1.0,
+   "peak_local": null
+  },
+  {
+   "city": "Karachi",
+   "date": "2026-12-17",
+   "date_display": "12/17",
+   "snap_date": "2026-12-17",
+   "time": "07:04",
+   "local_hhmm": "04:04",
+   "hour": 7,
+   "meteo": 26,
+   "actual": 27.0,
+   "err": -1.0,
+   "peak_local": null
+  },
+  {
+   "city": "Lucknow",
+   "date": "2026-12-17",
+   "date_display": "12/17",
+   "snap_date": "2026-12-17",
+   "time": "07:04",
+   "local_hhmm": "05:04",
+   "hour": 7,
+   "meteo": 16,
+   "actual": 17.0,
+   "err": -1.0,
+   "peak_local": null
+  },
+  {
+   "city": "Madrid",
+   "date": "2026-12-17",
+   "date_display": "12/17",
+   "snap_date": "2026-12-17",
+   "time": "07:04",
+   "local_hhmm": "00:04",
+   "hour": 7,
+   "meteo": 12,
+   "actual": 11.0,
+   "err": 1.0,
+   "peak_local": null
+  },
+  {
+   "city": "Manila",
+   "date": "2026-12-17",
+   "date_display": "12/17",
+   "snap_date": "2026-12-17",
+   "time": "07:04",
+   "local_hhmm": "07:04",
+   "hour": 7,
+   "meteo": 33,
+   "actual": 33.0,
+   "err": 0.0,
    "peak_local": null
   }
  ],
@@ -46767,7 +46858,7 @@
   },
   {
    "city": "Busan",
-   "n": 112,
+   "n": 113,
    "mae": 0.29,
    "periods": {
     "21-24": {
@@ -46779,7 +46870,7 @@
      "mae": 0.25
     },
     "06-09": {
-     "n": 31,
+     "n": 32,
      "mae": 0.19
     },
     "15-18": {
@@ -46799,7 +46890,7 @@
   },
   {
    "city": "Cape Town",
-   "n": 109,
+   "n": 110,
    "mae": 0.37,
    "periods": {
     "21-24": {
@@ -46823,8 +46914,8 @@
      "mae": 0.57
     },
     "06-09": {
-     "n": 12,
-     "mae": 1.33
+     "n": 13,
+     "mae": 1.31
     }
    },
    "best_period": "18-21"
@@ -47179,8 +47270,8 @@
   },
   {
    "city": "Karachi",
-   "n": 54,
-   "mae": 0.83,
+   "n": 55,
+   "mae": 0.84,
    "periods": {
     "12-15": {
      "n": 31,
@@ -47199,8 +47290,8 @@
      "mae": 0.0
     },
     "06-09": {
-     "n": 6,
-     "mae": 1.33
+     "n": 7,
+     "mae": 1.29
     },
     "其他": {
      "n": 1,
@@ -47211,8 +47302,8 @@
   },
   {
    "city": "Kuala Lumpur",
-   "n": 57,
-   "mae": 0.89,
+   "n": 58,
+   "mae": 0.9,
    "periods": {
     "09-12": {
      "n": 21,
@@ -47223,8 +47314,8 @@
      "mae": 0.24
     },
     "06-09": {
-     "n": 11,
-     "mae": 0.73
+     "n": 12,
+     "mae": 0.75
     },
     "15-18": {
      "n": 1,
@@ -47295,8 +47386,8 @@
   },
   {
    "city": "Lucknow",
-   "n": 53,
-   "mae": 0.58,
+   "n": 54,
+   "mae": 0.59,
    "periods": {
     "15-18": {
      "n": 9,
@@ -47315,8 +47406,8 @@
      "mae": 0.0
     },
     "06-09": {
-     "n": 6,
-     "mae": 0.33
+     "n": 7,
+     "mae": 0.43
     },
     "其他": {
      "n": 4,
@@ -47327,8 +47418,8 @@
   },
   {
    "city": "Madrid",
-   "n": 61,
-   "mae": 0.62,
+   "n": 62,
+   "mae": 0.63,
    "periods": {
     "21-24": {
      "n": 24,
@@ -47355,24 +47446,24 @@
      "mae": 0.67
     },
     "06-09": {
-     "n": 2,
-     "mae": 1.5
+     "n": 3,
+     "mae": 1.33
     }
    },
    "best_period": "18-21"
   },
   {
    "city": "Manila",
-   "n": 59,
-   "mae": 0.51,
+   "n": 60,
+   "mae": 0.5,
    "periods": {
     "09-12": {
      "n": 27,
      "mae": 0.44
     },
     "06-09": {
-     "n": 11,
-     "mae": 0.64
+     "n": 12,
+     "mae": 0.58
     },
     "18-21": {
      "n": 1,
