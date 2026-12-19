@@ -15962,5 +15962,41 @@
  "highest-temperature-in-manila-on-december-17-2026": {
   "temp": 33.0,
   "peak_bj": null
+ },
+ "highest-temperature-in-amsterdam-on-december-18-2026": {
+  "temp": 11.0,
+  "peak_bj": null
+ },
+ "highest-temperature-in-atlanta-on-december-18-2026": {
+  "temp": 55.0,
+  "peak_bj": null
+ },
+ "highest-temperature-in-buenos-aires-on-december-18-2026": {
+  "temp": 30.0,
+  "peak_bj": null
+ },
+ "highest-temperature-in-cape-town-on-december-18-2026": {
+  "temp": 25.0,
+  "peak_bj": null
+ },
+ "highest-temperature-in-dallas-on-december-18-2026": {
+  "temp": 61.0,
+  "peak_bj": null
+ },
+ "highest-temperature-in-guangzhou-on-december-18-2026": {
+  "temp": 16.0,
+  "peak_bj": null
+ },
+ "highest-temperature-in-paris-on-december-18-2026": {
+  "temp": 11.0,
+  "peak_bj": null
+ },
+ "highest-temperature-in-singapore-on-december-18-2026": {
+  "temp": 32.0,
+  "peak_bj": null
+ },
+ "highest-temperature-in-tel-aviv-on-december-18-2026": {
+  "temp": 18.0,
+  "peak_bj": null
  }
 }
