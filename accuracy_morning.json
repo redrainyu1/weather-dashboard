@@ -1,6 +1,6 @@
 {
  "model": "METEO",
- "n": 1904,
+ "n": 1907,
  "mae": 0.84,
  "bias": -0.47,
  "rows": [
@@ -24755,6 +24755,45 @@
    "actual": 18.0,
    "err": -2.0,
    "peak_local": null
+  },
+  {
+   "city": "Los Angeles",
+   "date": "2026-12-19",
+   "date_display": "12/19",
+   "snap_date": "2026-12-19",
+   "time": "06:02",
+   "local_hhmm": "14:02",
+   "hour": 6,
+   "meteo": 75,
+   "actual": 77.0,
+   "err": -2.0,
+   "peak_local": null
+  },
+  {
+   "city": "San Francisco",
+   "date": "2026-12-19",
+   "date_display": "12/19",
+   "snap_date": "2026-12-19",
+   "time": "06:02",
+   "local_hhmm": "14:02",
+   "hour": 6,
+   "meteo": 59,
+   "actual": 59.0,
+   "err": 0.0,
+   "peak_local": null
+  },
+  {
+   "city": "Seattle",
+   "date": "2026-12-19",
+   "date_display": "12/19",
+   "snap_date": "2026-12-19",
+   "time": "06:02",
+   "local_hhmm": "14:02",
+   "hour": 6,
+   "meteo": 45,
+   "actual": 45.0,
+   "err": 0.0,
+   "peak_local": null
   }
  ],
  "cities": [
@@ -25052,12 +25091,12 @@
   },
   {
    "city": "Los Angeles",
-   "n": 1,
-   "mae": 9.0,
+   "n": 2,
+   "mae": 5.5,
    "periods": {
     "06-09": {
-     "n": 1,
-     "mae": 9.0
+     "n": 2,
+     "mae": 5.5
     }
    },
    "best_period": null
@@ -25216,12 +25255,12 @@
   },
   {
    "city": "San Francisco",
-   "n": 5,
-   "mae": 1.0,
+   "n": 6,
+   "mae": 0.83,
    "periods": {
     "06-09": {
-     "n": 5,
-     "mae": 1.0
+     "n": 6,
+     "mae": 0.83
     }
    },
    "best_period": "06-09"
@@ -25240,12 +25279,12 @@
   },
   {
    "city": "Seattle",
-   "n": 13,
-   "mae": 1.77,
+   "n": 14,
+   "mae": 1.64,
    "periods": {
     "06-09": {
-     "n": 13,
-     "mae": 1.77
+     "n": 14,
+     "mae": 1.64
     }
    },
    "best_period": "06-09"
