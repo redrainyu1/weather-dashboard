@@ -1,6 +1,6 @@
 {
  "model": "METEO",
- "n": 3626,
+ "n": 3629,
  "mae": 0.84,
  "bias": -0.56,
  "rows": [
@@ -47104,6 +47104,19 @@
    "peak_local": null
   },
   {
+   "city": "Austin",
+   "date": "2026-12-20",
+   "date_display": "12/20",
+   "snap_date": "2026-12-20",
+   "time": "00:22",
+   "local_hhmm": "10:22",
+   "hour": 0,
+   "meteo": 64,
+   "actual": 65.0,
+   "err": -1.0,
+   "peak_local": null
+  },
+  {
    "city": "Buenos Aires",
    "date": "2026-12-20",
    "date_display": "12/20",
@@ -47130,6 +47143,19 @@
    "peak_local": null
   },
   {
+   "city": "Dallas",
+   "date": "2026-12-20",
+   "date_display": "12/20",
+   "snap_date": "2026-12-20",
+   "time": "00:22",
+   "local_hhmm": "10:22",
+   "hour": 0,
+   "meteo": 66,
+   "actual": 67.0,
+   "err": -1.0,
+   "peak_local": null
+  },
+  {
    "city": "Denver",
    "date": "2026-12-20",
    "date_display": "12/20",
@@ -47140,6 +47166,19 @@
    "meteo": 63,
    "actual": 63.0,
    "err": 0.0,
+   "peak_local": null
+  },
+  {
+   "city": "Guangzhou",
+   "date": "2026-12-21",
+   "date_display": "12/21",
+   "snap_date": "2026-12-21",
+   "time": "00:22",
+   "local_hhmm": "00:22",
+   "hour": 0,
+   "meteo": 14,
+   "actual": 11.0,
+   "err": 3.0,
    "peak_local": null
   }
  ],
@@ -47242,7 +47281,7 @@
   },
   {
    "city": "Austin",
-   "n": 112,
+   "n": 113,
    "mae": 0.9,
    "periods": {
     "21-24": {
@@ -47250,8 +47289,8 @@
      "mae": 1.33
     },
     "其他": {
-     "n": 77,
-     "mae": 0.61
+     "n": 78,
+     "mae": 0.62
     },
     "06-09": {
      "n": 1,
@@ -47474,7 +47513,7 @@
   },
   {
    "city": "Dallas",
-   "n": 104,
+   "n": 105,
    "mae": 1.17,
    "periods": {
     "21-24": {
@@ -47482,7 +47521,7 @@
      "mae": 1.45
     },
     "其他": {
-     "n": 60,
+     "n": 61,
      "mae": 0.75
     },
     "18-21": {
@@ -47530,8 +47569,8 @@
   },
   {
    "city": "Guangzhou",
-   "n": 81,
-   "mae": 0.89,
+   "n": 82,
+   "mae": 0.91,
    "periods": {
     "09-12": {
      "n": 38,
@@ -47554,8 +47593,8 @@
      "mae": 0.7
     },
     "其他": {
-     "n": 12,
-     "mae": 1.83
+     "n": 13,
+     "mae": 1.92
     }
    },
    "best_period": "12-15"
