@@ -1,7 +1,7 @@
 {
  "model": "METEO",
- "n": 1920,
- "mae": 0.85,
+ "n": 1924,
+ "mae": 0.84,
  "bias": -0.48,
  "rows": [
   {
@@ -24963,16 +24963,68 @@
    "actual": 11.0,
    "err": 0.0,
    "peak_local": null
+  },
+  {
+   "city": "Amsterdam",
+   "date": "2026-12-27",
+   "date_display": "12/27",
+   "snap_date": "2026-12-27",
+   "time": "10:02",
+   "local_hhmm": "03:02",
+   "hour": 10,
+   "meteo": 9,
+   "actual": 10.0,
+   "err": -1.0,
+   "peak_local": null
+  },
+  {
+   "city": "Cape Town",
+   "date": "2026-12-27",
+   "date_display": "12/27",
+   "snap_date": "2026-12-27",
+   "time": "10:02",
+   "local_hhmm": "04:02",
+   "hour": 10,
+   "meteo": 28,
+   "actual": 28.0,
+   "err": 0.0,
+   "peak_local": null
+  },
+  {
+   "city": "Chengdu",
+   "date": "2026-12-27",
+   "date_display": "12/27",
+   "snap_date": "2026-12-27",
+   "time": "10:02",
+   "local_hhmm": "10:02",
+   "hour": 10,
+   "meteo": 13,
+   "actual": 13.0,
+   "err": 0.0,
+   "peak_local": null
+  },
+  {
+   "city": "Chongqing",
+   "date": "2026-12-27",
+   "date_display": "12/27",
+   "snap_date": "2026-12-27",
+   "time": "10:02",
+   "local_hhmm": "10:02",
+   "hour": 10,
+   "meteo": 11,
+   "actual": 11.0,
+   "err": 0.0,
+   "peak_local": null
   }
  ],
  "cities": [
   {
    "city": "Amsterdam",
-   "n": 80,
+   "n": 81,
    "mae": 0.65,
    "periods": {
     "09-12": {
-     "n": 63,
+     "n": 64,
      "mae": 0.67
     },
     "06-09": {
@@ -25056,12 +25108,12 @@
   },
   {
    "city": "Cape Town",
-   "n": 103,
-   "mae": 0.92,
+   "n": 104,
+   "mae": 0.91,
    "periods": {
     "09-12": {
-     "n": 72,
-     "mae": 0.81
+     "n": 73,
+     "mae": 0.79
     },
     "06-09": {
      "n": 31,
@@ -25072,12 +25124,12 @@
   },
   {
    "city": "Chengdu",
-   "n": 99,
+   "n": 100,
    "mae": 0.27,
    "periods": {
     "09-12": {
-     "n": 72,
-     "mae": 0.28
+     "n": 73,
+     "mae": 0.27
     },
     "06-09": {
      "n": 27,
@@ -25100,11 +25152,11 @@
   },
   {
    "city": "Chongqing",
-   "n": 87,
+   "n": 88,
    "mae": 0.3,
    "periods": {
     "09-12": {
-     "n": 60,
+     "n": 61,
      "mae": 0.25
     },
     "06-09": {
