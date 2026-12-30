@@ -1,6 +1,6 @@
 {
  "model": "METEO",
- "n": 3638,
+ "n": 3642,
  "mae": 0.84,
  "bias": -0.56,
  "rows": [
@@ -47286,6 +47286,32 @@
    "peak_local": null
   },
   {
+   "city": "Chengdu",
+   "date": "2026-12-29",
+   "date_display": "12/29",
+   "snap_date": "2026-12-29",
+   "time": "02:54",
+   "local_hhmm": "02:54",
+   "hour": 2,
+   "meteo": 10,
+   "actual": 13.0,
+   "err": -3.0,
+   "peak_local": null
+  },
+  {
+   "city": "Chongqing",
+   "date": "2026-12-29",
+   "date_display": "12/29",
+   "snap_date": "2026-12-29",
+   "time": "02:54",
+   "local_hhmm": "02:54",
+   "hour": 2,
+   "meteo": 9,
+   "actual": 10.0,
+   "err": -1.0,
+   "peak_local": null
+  },
+  {
    "city": "Dallas",
    "date": "2026-12-28",
    "date_display": "12/28",
@@ -47295,6 +47321,32 @@
    "hour": 2,
    "meteo": 61,
    "actual": 61.0,
+   "err": 0.0,
+   "peak_local": null
+  },
+  {
+   "city": "Guangzhou",
+   "date": "2026-12-29",
+   "date_display": "12/29",
+   "snap_date": "2026-12-29",
+   "time": "02:54",
+   "local_hhmm": "02:54",
+   "hour": 2,
+   "meteo": 18,
+   "actual": 17.0,
+   "err": 1.0,
+   "peak_local": null
+  },
+  {
+   "city": "Shanghai",
+   "date": "2026-12-29",
+   "date_display": "12/29",
+   "snap_date": "2026-12-29",
+   "time": "02:54",
+   "local_hhmm": "02:54",
+   "hour": 2,
+   "meteo": 11,
+   "actual": 11.0,
    "err": 0.0,
    "peak_local": null
   }
@@ -47546,8 +47598,8 @@
   },
   {
    "city": "Chengdu",
-   "n": 115,
-   "mae": 0.32,
+   "n": 116,
+   "mae": 0.34,
    "periods": {
     "12-15": {
      "n": 49,
@@ -47558,8 +47610,8 @@
      "mae": 0.28
     },
     "其他": {
-     "n": 7,
-     "mae": 2.14
+     "n": 8,
+     "mae": 2.25
     },
     "15-18": {
      "n": 5,
@@ -47598,8 +47650,8 @@
   },
   {
    "city": "Chongqing",
-   "n": 106,
-   "mae": 0.27,
+   "n": 107,
+   "mae": 0.28,
    "periods": {
     "12-15": {
      "n": 38,
@@ -47618,8 +47670,8 @@
      "mae": 0.0
     },
     "其他": {
-     "n": 11,
-     "mae": 1.27
+     "n": 12,
+     "mae": 1.25
     },
     "18-21": {
      "n": 2,
@@ -47686,8 +47738,8 @@
   },
   {
    "city": "Guangzhou",
-   "n": 82,
-   "mae": 0.91,
+   "n": 83,
+   "mae": 0.92,
    "periods": {
     "09-12": {
      "n": 38,
@@ -47710,8 +47762,8 @@
      "mae": 0.7
     },
     "其他": {
-     "n": 13,
-     "mae": 1.92
+     "n": 14,
+     "mae": 1.86
     }
    },
    "best_period": "12-15"
@@ -48502,8 +48554,8 @@
   },
   {
    "city": "Shanghai",
-   "n": 55,
-   "mae": 0.58,
+   "n": 56,
+   "mae": 0.57,
    "periods": {
     "21-24": {
      "n": 2,
@@ -48522,8 +48574,8 @@
      "mae": 0.0
     },
     "其他": {
-     "n": 9,
-     "mae": 1.0
+     "n": 10,
+     "mae": 0.9
     }
    },
    "best_period": "12-15"
