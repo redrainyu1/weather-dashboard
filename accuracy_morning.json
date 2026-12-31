@@ -1,6 +1,6 @@
 {
  "model": "METEO",
- "n": 1927,
+ "n": 1930,
  "mae": 0.84,
  "bias": -0.48,
  "rows": [
@@ -25054,21 +25054,60 @@
    "actual": 10.0,
    "err": 0.0,
    "peak_local": null
+  },
+  {
+   "city": "Amsterdam",
+   "date": "2026-12-30",
+   "date_display": "12/30",
+   "snap_date": "2026-12-30",
+   "time": "07:06",
+   "local_hhmm": "00:06",
+   "hour": 7,
+   "meteo": 11,
+   "actual": 11.0,
+   "err": 0.0,
+   "peak_local": null
+  },
+  {
+   "city": "Cape Town",
+   "date": "2026-12-30",
+   "date_display": "12/30",
+   "snap_date": "2026-12-30",
+   "time": "07:06",
+   "local_hhmm": "01:06",
+   "hour": 7,
+   "meteo": 26,
+   "actual": 26.0,
+   "err": 0.0,
+   "peak_local": null
+  },
+  {
+   "city": "Chongqing",
+   "date": "2026-12-30",
+   "date_display": "12/30",
+   "snap_date": "2026-12-30",
+   "time": "07:06",
+   "local_hhmm": "07:06",
+   "hour": 7,
+   "meteo": 10,
+   "actual": 10.0,
+   "err": 0.0,
+   "peak_local": null
   }
  ],
  "cities": [
   {
    "city": "Amsterdam",
-   "n": 82,
-   "mae": 0.65,
+   "n": 83,
+   "mae": 0.64,
    "periods": {
     "09-12": {
      "n": 64,
      "mae": 0.67
     },
     "06-09": {
-     "n": 18,
-     "mae": 0.56
+     "n": 19,
+     "mae": 0.53
     }
    },
    "best_period": "06-09"
@@ -25147,7 +25186,7 @@
   },
   {
    "city": "Cape Town",
-   "n": 105,
+   "n": 106,
    "mae": 0.92,
    "periods": {
     "09-12": {
@@ -25155,8 +25194,8 @@
      "mae": 0.79
     },
     "06-09": {
-     "n": 32,
-     "mae": 1.22
+     "n": 33,
+     "mae": 1.18
     }
    },
    "best_period": "09-12"
@@ -25191,16 +25230,16 @@
   },
   {
    "city": "Chongqing",
-   "n": 88,
-   "mae": 0.3,
+   "n": 89,
+   "mae": 0.29,
    "periods": {
     "09-12": {
      "n": 61,
      "mae": 0.25
     },
     "06-09": {
-     "n": 27,
-     "mae": 0.41
+     "n": 28,
+     "mae": 0.39
     }
    },
    "best_period": "09-12"
