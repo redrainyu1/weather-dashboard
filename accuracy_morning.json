@@ -1,6 +1,6 @@
 {
  "model": "METEO",
- "n": 1930,
+ "n": 1933,
  "mae": 0.84,
  "bias": -0.48,
  "rows": [
@@ -25093,6 +25093,45 @@
    "actual": 10.0,
    "err": 0.0,
    "peak_local": null
+  },
+  {
+   "city": "Cape Town",
+   "date": "2026-12-31",
+   "date_display": "12/31",
+   "snap_date": "2026-12-31",
+   "time": "09:12",
+   "local_hhmm": "03:12",
+   "hour": 9,
+   "meteo": 22,
+   "actual": 24.0,
+   "err": -2.0,
+   "peak_local": null
+  },
+  {
+   "city": "Chengdu",
+   "date": "2026-12-31",
+   "date_display": "12/31",
+   "snap_date": "2026-12-31",
+   "time": "09:12",
+   "local_hhmm": "09:12",
+   "hour": 9,
+   "meteo": 13,
+   "actual": 14.0,
+   "err": -1.0,
+   "peak_local": null
+  },
+  {
+   "city": "Chongqing",
+   "date": "2026-12-31",
+   "date_display": "12/31",
+   "snap_date": "2026-12-31",
+   "time": "09:12",
+   "local_hhmm": "09:12",
+   "hour": 9,
+   "meteo": 13,
+   "actual": 13.0,
+   "err": 0.0,
+   "peak_local": null
   }
  ],
  "cities": [
@@ -25186,12 +25225,12 @@
   },
   {
    "city": "Cape Town",
-   "n": 106,
-   "mae": 0.92,
+   "n": 107,
+   "mae": 0.93,
    "periods": {
     "09-12": {
-     "n": 73,
-     "mae": 0.79
+     "n": 74,
+     "mae": 0.81
     },
     "06-09": {
      "n": 33,
@@ -25202,12 +25241,12 @@
   },
   {
    "city": "Chengdu",
-   "n": 101,
+   "n": 102,
    "mae": 0.27,
    "periods": {
     "09-12": {
-     "n": 73,
-     "mae": 0.27
+     "n": 74,
+     "mae": 0.28
     },
     "06-09": {
      "n": 28,
@@ -25230,12 +25269,12 @@
   },
   {
    "city": "Chongqing",
-   "n": 89,
+   "n": 90,
    "mae": 0.29,
    "periods": {
     "09-12": {
-     "n": 61,
-     "mae": 0.25
+     "n": 62,
+     "mae": 0.24
     },
     "06-09": {
      "n": 28,
